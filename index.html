@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Windows 11</title>
+
+    <!-- Core CSS -->
+    <link rel="stylesheet" href="css/core/reset.css">
+    <link rel="stylesheet" href="css/core/variables.css">
+    <link rel="stylesheet" href="css/core/fluent-design.css">
+    <link rel="stylesheet" href="css/core/animations.css">
+
+    <!-- Component CSS -->
+    <link rel="stylesheet" href="css/components/desktop.css">
+    <link rel="stylesheet" href="css/components/taskbar.css">
+    <link rel="stylesheet" href="css/components/start-menu.css">
+    <link rel="stylesheet" href="css/components/window.css">
+    <link rel="stylesheet" href="css/components/system-tray.css">
+
+    <!-- App CSS -->
+    <link rel="stylesheet" href="css/apps/file-explorer.css">
+    <link rel="stylesheet" href="css/apps/calculator.css">
+    <link rel="stylesheet" href="css/apps/notepad.css">
+    <link rel="stylesheet" href="css/apps/browser.css">
+    <link rel="stylesheet" href="css/apps/settings.css">
+</head>
+<body data-theme="light">
+    <!-- Desktop -->
+    <div id="desktop" class="desktop">
+        <div id="desktop-icons" class="desktop-icons"></div>
+    </div>
+
+    <!-- Windows Container -->
+    <div id="windows-container" class="windows-container"></div>
+
+    <!-- Start Menu -->
+    <div id="start-menu" class="start-menu hidden">
+        <div class="start-menu-header">
+            <input type="text" class="start-search" placeholder="Search for apps, settings, and documents">
+        </div>
+        <div class="start-menu-content">
+            <div class="pinned-apps">
+                <h3>Pinned</h3>
+                <div id="pinned-apps-grid" class="apps-grid"></div>
+            </div>
+        </div>
+        <div class="start-menu-footer">
+            <div class="user-profile">
+                <div class="user-avatar">👤</div>
+                <span class="user-name">User</span>
+            </div>
+            <button class="power-button">⏻</button>
+        </div>
+    </div>
+
+    <!-- Taskbar -->
+    <div id="taskbar" class="taskbar">
+        <button id="start-button" class="start-button">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                <rect x="1" y="1" width="8" height="8" rx="1"/>
+                <rect x="11" y="1" width="8" height="8" rx="1"/>
+                <rect x="1" y="11" width="8" height="8" rx="1"/>
+                <rect x="11" y="11" width="8" height="8" rx="1"/>
+            </svg>
+        </button>
+        <div id="taskbar-apps" class="taskbar-apps"></div>
+        <div id="system-tray" class="system-tray">
+            <div class="system-icons">
+                <button class="system-icon" title="Network">📶</button>
+                <button class="system-icon" title="Volume">🔊</button>
+                <button class="system-icon" title="Battery">🔋</button>
+            </div>
+            <div id="system-clock" class="system-clock">
+                <div class="clock-time">12:00 PM</div>
+                <div class="clock-date">1/1/2025</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Context Menu -->
+    <div id="context-menu" class="context-menu hidden"></div>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Core JS -->
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

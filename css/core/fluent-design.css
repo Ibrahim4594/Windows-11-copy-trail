@@ -1,0 +1,111 @@
+/* Fluent Design System */
+
+/* Acrylic Effect */
+.acrylic {
+    background: var(--start-menu-bg);
+    backdrop-filter: blur(40px) saturate(150%);
+    -webkit-backdrop-filter: blur(40px) saturate(150%);
+}
+
+/* Mica Effect */
+.mica {
+    background: var(--window-bg);
+    backdrop-filter: blur(80px);
+    -webkit-backdrop-filter: blur(80px);
+}
+
+/* Reveal Effect (Hover Light) */
+.reveal {
+    position: relative;
+    overflow: hidden;
+}
+
+.reveal::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform var(--transition-normal);
+    pointer-events: none;
+    border-radius: 50%;
+}
+
+.reveal:hover::before {
+    transform: translate(-50%, -50%) scale(3);
+}
+
+/* Material Depth */
+.depth-2 {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.depth-4 {
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.depth-8 {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.depth-16 {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.depth-32 {
+    box-shadow: var(--window-shadow);
+}
+
+/* Rounded Corners */
+.rounded-sm {
+    border-radius: var(--radius-small);
+}
+
+.rounded-md {
+    border-radius: var(--radius-medium);
+}
+
+.rounded-lg {
+    border-radius: var(--radius-large);
+}
+
+/* Glass Morphism */
+.glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Interactive States */
+.interactive {
+    transition: background-color var(--transition-fast),
+                transform var(--transition-fast),
+                box-shadow var(--transition-fast);
+}
+
+.interactive:hover {
+    background-color: var(--button-hover-bg);
+}
+
+.interactive:active {
+    background-color: var(--button-active-bg);
+    transform: scale(0.98);
+}
+
+/* Focus Visible */
+.focus-visible:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+/* Disabled State */
+.disabled,
+[disabled] {
+    opacity: 0.5;
+    cursor: not-allowed;
+    pointer-events: none;
+}

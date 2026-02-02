@@ -1,0 +1,95 @@
+/* CSS Variables */
+:root {
+    /* Colors - Light Theme */
+    --bg-primary: #f3f3f3;
+    --bg-secondary: #ffffff;
+    --bg-tertiary: #f9f9f9;
+    --text-primary: #000000;
+    --text-secondary: #605e5c;
+    --text-tertiary: #8a8886;
+    --border-color: #e1dfdd;
+    --accent-color: #0067c0;
+    --accent-hover: #005a9e;
+    --accent-light: rgba(0, 103, 192, 0.1);
+
+    /* Taskbar & Start Menu */
+    --taskbar-bg: rgba(243, 243, 243, 0.9);
+    --taskbar-border: rgba(0, 0, 0, 0.08);
+    --start-menu-bg: rgba(243, 243, 243, 0.85);
+
+    /* Window */
+    --window-bg: #f3f3f3;
+    --window-titlebar-bg: rgba(243, 243, 243, 0.9);
+    --window-border: rgba(0, 0, 0, 0.1);
+    --window-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+
+    /* Buttons */
+    --button-hover-bg: rgba(0, 0, 0, 0.05);
+    --button-active-bg: rgba(0, 0, 0, 0.08);
+
+    /* Scrollbar */
+    --scrollbar-thumb: rgba(0, 0, 0, 0.3);
+    --scrollbar-thumb-hover: rgba(0, 0, 0, 0.5);
+
+    /* Spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 12px;
+    --spacing-lg: 16px;
+    --spacing-xl: 24px;
+    --spacing-xxl: 32px;
+
+    /* Border Radius */
+    --radius-small: 4px;
+    --radius-medium: 8px;
+    --radius-large: 12px;
+
+    /* Typography */
+    --font-size-sm: 12px;
+    --font-size-md: 14px;
+    --font-size-lg: 16px;
+    --font-size-xl: 20px;
+
+    /* Z-Index Layers */
+    --z-desktop: 1;
+    --z-windows: 1000;
+    --z-taskbar: 100000;
+    --z-start-menu: 100001;
+    --z-context-menu: 100002;
+    --z-dialog: 10000;
+    --z-toast: 100003;
+
+    /* Transitions */
+    --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Dark Theme */
+[data-theme="dark"] {
+    --bg-primary: #202020;
+    --bg-secondary: #2b2b2b;
+    --bg-tertiary: #323232;
+    --text-primary: #ffffff;
+    --text-secondary: #e0e0e0;
+    --text-tertiary: #a0a0a0;
+    --border-color: #3f3f3f;
+    --accent-color: #60cdff;
+    --accent-hover: #4db8ff;
+    --accent-light: rgba(96, 205, 255, 0.1);
+
+    --taskbar-bg: rgba(32, 32, 32, 0.9);
+    --taskbar-border: rgba(255, 255, 255, 0.08);
+    --start-menu-bg: rgba(43, 43, 43, 0.85);
+
+    --window-bg: #2b2b2b;
+    --window-titlebar-bg: rgba(43, 43, 43, 0.9);
+    --window-border: rgba(255, 255, 255, 0.1);
+    --window-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+
+    --button-hover-bg: rgba(255, 255, 255, 0.08);
+    --button-active-bg: rgba(255, 255, 255, 0.12);
+
+    --scrollbar-thumb: rgba(255, 255, 255, 0.3);
+    --scrollbar-thumb-hover: rgba(255, 255, 255, 0.5);
+}

@@ -1,0 +1,147 @@
+/* Taskbar */
+.taskbar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    background: var(--taskbar-bg);
+    backdrop-filter: blur(40px) saturate(150%);
+    -webkit-backdrop-filter: blur(40px) saturate(150%);
+    border-top: 1px solid var(--taskbar-border);
+    z-index: var(--z-taskbar);
+    padding: 0 var(--spacing-md);
+}
+
+/* Start Button */
+.start-button {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-small);
+    color: var(--text-primary);
+    transition: background-color var(--transition-fast);
+}
+
+.start-button:hover {
+    background-color: var(--button-hover-bg);
+}
+
+.start-button:active,
+.start-button.active {
+    background-color: var(--button-active-bg);
+}
+
+/* Taskbar Apps */
+.taskbar-apps {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    height: 100%;
+}
+
+.taskbar-app {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-small);
+    font-size: 20px;
+    transition: background-color var(--transition-fast);
+}
+
+.taskbar-app:hover {
+    background-color: var(--button-hover-bg);
+}
+
+.taskbar-app.active {
+    background-color: var(--button-active-bg);
+}
+
+.taskbar-app::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 3px;
+    background: var(--accent-color);
+    border-radius: 2px;
+    transition: width var(--transition-fast);
+}
+
+.taskbar-app.has-window::after {
+    width: 20px;
+}
+
+.taskbar-app.active::after {
+    width: 30px;
+}
+
+/* System Tray */
+.system-tray {
+    position: absolute;
+    right: var(--spacing-sm);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    height: 100%;
+}
+
+.system-icons {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+}
+
+.system-icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-small);
+    font-size: 16px;
+    transition: background-color var(--transition-fast);
+}
+
+.system-icon:hover {
+    background-color: var(--button-hover-bg);
+}
+
+.system-clock {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0 var(--spacing-sm);
+    cursor: pointer;
+    border-radius: var(--radius-small);
+    transition: background-color var(--transition-fast);
+    user-select: none;
+}
+
+.system-clock:hover {
+    background-color: var(--button-hover-bg);
+}
+
+.clock-time {
+    font-size: var(--font-size-sm);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.clock-date {
+    font-size: 11px;
+    color: var(--text-secondary);
+    line-height: 1.2;
+}
